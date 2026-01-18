@@ -1,1 +1,3 @@
-# .github
+# *Why Your Energy Is Stuck — And What’s Really Causing It*
+## *Discover why your energy is stuck and the hidden emotional, mental, and spiritual causes draining your life force—plus how awareness begins healing. Your energy is sacred. Protect it. Nurture it. Let it rise.* [More details…](https://spiritualkhazaana.com/web-stories/why-your-energy-is-stuck/)
+## #stuck #stuckenergy #spiritualblockage #emotionalhealing #energyclearing #spiritualbypassing #whyyourenergyisstuck #howtounblockenergy #feelyourfeelings #groundingtechniques #energyflow #soulalignment #motivation #inspiration #webstory #blockedenergysymptoms #spiritualenergystuck #lowenergyspiritualreasons #emotionalenergyblockage #howtoreleasestuckenergy
